@@ -1,0 +1,29 @@
+[
+  { "type": "sentence", "en": "One, two, three, four!", "pt": "Um, dois, três, quatro!", "phonetic": "uân tchú thrí fôrh" },
+  { "type": "sentence", "en": "I eat fruit!", "pt": "Eu como fruta!", "phonetic": "ái ít frút" },
+  { "type": "sentence", "en": "Every single day", "pt": "Todos os dias", "phonetic": "évri síngôl dêi" },
+
+  { "type": "sentence", "en": "Mondays", "pt": "Segunda-feira", "phonetic": "mândêiz" },
+  { "type": "sentence", "en": "Tuesdays", "pt": "Terça-feira", "phonetic": "tchúzdeiz" },
+  { "type": "sentence", "en": "Wednesdays", "pt": "Quarta-feira", "phonetic": "uénzdeiz" },
+  { "type": "sentence", "en": "Thursdays", "pt": "Quinta-feira", "phonetic": "thârhzdeiz" },
+  { "type": "sentence", "en": "Fridays", "pt": "Sexta-feira", "phonetic": "frháidêiz" },
+  { "type": "sentence", "en": "Saturdays", "pt": "Sábado", "phonetic": "sátârdeiz" },
+  { "type": "sentence", "en": "Sundays", "pt": "Domingo", "phonetic": "sândêiz" },
+
+  { "type": "sentence", "en": "apples", "pt": "maçãs", "phonetic": "épâlz" },
+  { "type": "sentence", "en": "pears", "pt": "peras", "phonetic": "pérhz" },
+  { "type": "sentence", "en": "cherries", "pt": "cerejas", "phonetic": "tchérhiz" },
+  { "type": "sentence", "en": "mangoes", "pt": "mangas", "phonetic": "méngoûz" },
+  { "type": "sentence", "en": "grapes", "pt": "uvas", "phonetic": "grheips" },
+  { "type": "sentence", "en": "berries", "pt": "bagas", "phonetic": "bérhiz" },
+
+  { "type": "sentence", "en": "Mondays I eat apples", "pt": "Segundas eu como maçãs", "phonetic": "mândêiz ái ít épâlz" },
+  { "type": "sentence", "en": "Tuesdays I eat pears", "pt": "Terças eu como peras", "phonetic": "tchúzdeiz ái ít pérhz" },
+  { "type": "sentence", "en": "Wednesdays I eat cherries", "pt": "Quartas eu como cerejas", "phonetic": "uénzdeiz ái ít tchérhiz" },
+  { "type": "sentence", "en": "Thursdays I don't care!", "pt": "Quintas eu não ligo!", "phonetic": "thârhzdeiz ái dount kérh" },
+  { "type": "sentence", "en": "Fridays I eat mangoes", "pt": "Sextas eu como mangas", "phonetic": "frháidêiz ái ít méngoûz" },
+  { "type": "sentence", "en": "Saturdays some grapes", "pt": "Sábados algumas uvas", "phonetic": "sátârdeiz sâm grheips" },
+  { "type": "sentence", "en": "Sundays I eat berries", "pt": "Domingos eu como frutas vermelhas", "phonetic": "sândêiz ái ít bérhiz" },
+  { "type": "sentence", "en": "I think that fruits are great!", "pt": "Eu acho que frutas são ótimas!", "phonetic": "ái thínk dhét frúts arh grheitch" }
+]
